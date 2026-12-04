@@ -48,7 +48,7 @@ searchButton.onclick = search
  * inject bookmarks into html
  */
 
-const bookmarks = [{"id":"uh6e6kCyxgL5GZzw","label":"reddit","bookmarks":[{"id":"DcGI66eYvMOfY5rx","label":"r/startpages","url":"https://www.reddit.com/r/startpages/"},{"id":"f8ZXUxKaezOuKT8t","label":"r/typescript","url":"https://www.reddit.com/r/typescript/"},{"id":"7RvS9LNOoN3iqBwZ","label":"r/reactjs","url":"https://www.reddit.com/r/reactjs/"}]},{"id":"YcUlTZ8zkcSYuV0r","label":"design tools","bookmarks":[{"id":"K8722giAC6ZYxZg2","label":"pixlrx","url":"https://pixlr.com/x/"},{"id":"UJzUKUgJAvp9aszj","label":"image enlarger","url":"https://bigjpg.com/en"},{"id":"QT9paqdqLyTUo1G0","label":"haikei","url":"https://app.haikei.app/"},{"id":"sebkIIMOM73FPdfR","label":"css gradients","url":"https://larsenwork.com/easing-gradients/"}]},{"id":"AuAfRQ7RmM9o6n8u","label":"worth reading","bookmarks":[{"id":"JN7SORmsCBDkYVjM","label":"happy hues","url":"https://www.happyhues.co/"},{"id":"bbg8CE2fjVH3rjhs","label":"styled-components","url":"https://www.joshwcomeau.com/react/demystifying-styled-components/"},{"id":"cNr228HSlVT2jcYJ","label":"react docs","url":"https://reactjs.org/docs/getting-started.html"}]},{"id":"gKjyWBAlZ4FajuWI","label":"sources","bookmarks":[{"id":"b8KM1ALt7pr6n1Rs","label":"icons","url":"https://feathericons.com/"},{"id":"58g73Km8Ya3cCQM0","label":"gif","url":"https://designyoutrust.com/2019/05/the-chill-and-retro-motion-pixel-art-of-motocross-saito/"},{"id":"S6eulVIwNjgJklys","label":"@startpage","url":"https://prettycoffee.github.io/startpage"},{"id":"2cKbuIGHl9NK4gX8","label":"author","url":"https://prettycoffee.github.io/"}]}]
+const bookmarks = []
 
 const createGroupContainer = () => {
   const container = document.createElement("div")

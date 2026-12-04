@@ -1,20 +1,20 @@
 :root {
   /** colors */
-  --color-name: nord;
-  --color-bg-shade: #252A33;
-  --color-bg-base: #2E3440;
-  --color-bg-surface: #373E4D;
-  --color-bg-highlight: #40495A;
-  --color-fg-shade: #768CB2;
-  --color-fg-base: #A6B4CD;
-  --color-fg-surface: #D6DCE8;
-  --color-fg-highlight: #FFFFFF;
-  --color-primary-bg: #2C4948;
+  --color-name: custom;
+  --color-bg-shade: #BAD4A3;
+  --color-bg-base: #EAF2E3;
+  --color-bg-surface: #FFFFFF;
+  --color-bg-highlight: #FFFFFF;
+  --color-fg-shade: #2E443C;
+  --color-fg-base: #3A554B;
+  --color-fg-surface: #46665A;
+  --color-fg-highlight: #517769;
+  --color-primary-bg: #9AC2C2;
   --color-primary-base: #579190;
-  --color-primary-fg: #9AC2C2;
-  --color-secondary-bg: #25394C;
+  --color-primary-fg: #2C4948;
+  --color-secondary-bg: #8BA9C6;
   --color-secondary-base: #4A7197;
-  --color-secondary-fg: #8BA9C6;
+  --color-secondary-fg: #25394C;
   --color-palette-red: #E06C75;
   --color-palette-green: #98C379;
   --color-palette-yellow: #E5C07B;
@@ -29,8 +29,8 @@
   --display-image: block;
 
   /** surface */
-  --surface-maxWidth: 1000px;
-  --surface-shadow: 12px 12px 0px rgb(44, 73, 72), 24px 24px 0px rgb(42.25, 69, 73), 36px 36px 0px rgb(40.5, 65, 74), 48px 48px 0px rgb(38.75, 61, 75), 60px 60px 0px rgb(37, 57, 76);
+  --surface-maxWidth: 1030px;
+  --surface-shadow: 0px 0px 0px #9AC2C2;
   --surface-borderRadius: 0px;
 
   /** spacing */
@@ -42,5 +42,5 @@
 
   /** others */
   --picture-size: 300px;
-  --group-count: 4;
+  --group-count: 0;
 }
